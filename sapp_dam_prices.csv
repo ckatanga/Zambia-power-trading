@@ -1,0 +1,21 @@
+month,dam_avg_usd_mwh,off_peak,standard,peak,traded_share_of_matched,basis
+2024-06,156,,,,0.994,drought; reported
+2024-07,162,110,183,272,0.952,drought; reported
+2024-12,165,,,,,drought; reported
+2025-01,148,,,,,drought; reported
+2025-02,148,,,,,drought; reported
+2025-03,123,,,,,drought; market surveillance report
+2025-04,176,,196,,,drought; derived from May report
+2025-05,126,105,139,,,drought; reported
+2025-07,92,,,,,derived from Aug report (+5.4%)
+2025-08,97,72,99,176,,reported
+2025-09,86,,,,,reported in Oct report
+2025-10,98,,,,0.503,reported (time-of-use figures ambiguous in source so left blank)
+2025-11,92,,,,,reported
+2025-12,74,57,82,114,,average reported; standard and peak derived
+2026-01,73,57,80,112,0.60,reported
+2026-02,75,,,,,reported
+2026-03,68,55,72,100,,average and off-peak reported; rest derived
+2026-04,64,51,67,108,0.485,reported
+2026-05,58,47,55,112,0.667,reported
+2026-06,53,44,47,97,0.71,reported

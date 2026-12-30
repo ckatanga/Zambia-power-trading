@@ -1,0 +1,5 @@
+scenario,year,hours,import_limit_mw,national_imports_gwh,national_shed_gwh,full_import_hours,closed_export_hours,no_import_hours,max_meter_error_mwh
+Base_2027,2027,8760,400,41.53367769,0,44,5671,5715,0
+Kafue_dry,2027,8760,400,1160.351222,0,2881,816,3697,0
+Both_rivers_dry,2027,8760,400,1903.245,0,4431,730,5161,0
+Stress,2027,8760,200,1752,2643.357,8760,0,8760,0

@@ -1,0 +1,20 @@
+from,to,circuits,rating_mva,basis
+Zimbabwe,Kariba,2,700,assumed count
+Kariba,Leopards Hill,2,700,assumed count
+Kariba,Kafue West,1,700,assumed count
+Kafue Gorge,Leopards Hill,2,661,IRP rating; assumed count
+Kafue Gorge,Kafue West,2,703,IRP rating; assumed count
+Kafue West,Lusaka West,2,674,IRP rating; assumed count
+Leopards Hill,Lusaka West,1,700,assumed count
+Leopards Hill,Kabwe,3,700,assumed count
+Kabwe,Kitwe,2,700,assumed count
+Kabwe,Luano,1,700,JICA table; assumed count
+Kitwe,Luano,1,700,assumed count
+Kitwe,Ndola,1,250,assumed
+Luano,Kansanshi,2,700,assumed count
+Kansanshi,Lumwana,1,698,IRP rating; assumed count
+Lumwana,Kalumbila,1,663,IRP rating; assumed count
+Lusaka West,Mumbwa,2,700,ZESCO 2016 report
+Mumbwa,Kalumbila,2,696,ZESCO 2016 report and IRP rating
+Maamba,Muzuma,2,700,assumed count
+Muzuma,Kafue West,1,700,assumed count

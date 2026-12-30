@@ -1,0 +1,105 @@
+{
+  "scenarios": [
+    "Base_2027",
+    "Kafue_dry",
+    "Both_rivers_dry",
+    "Stress"
+  ],
+  "simulations": 10000,
+  "seed": 20271230,
+  "downside_weight": 0.25,
+  "outage_start_hour": 17,
+  "fixed_zmw_share": 0.25,
+  "initial_zmw_per_usd": 25,
+  "import_right_mw_at_source": 11,
+  "import_loss": 0.05,
+  "import_wheeling_per_delivered_mwh": 9,
+  "balancing_premium_per_source_mwh": 18,
+  "block_against_spot_exports": true,
+  "primary_type": "flat",
+  "cover_reservation_usd_kw_month": 1.5,
+  "overhead_usd_month": 5000,
+  "credit_limit_usd": 1500000,
+  "battery": {
+    "power_mw": 5,
+    "capacity_mwh": 20,
+    "round_trip_efficiency": 0.88,
+    "wear_usd_per_mwh_out": 4,
+    "lease_usd_per_month": 11000
+  },
+  "risk": {
+    "Base_2027": {
+      "outage_day": 0.06,
+      "route_day": 0.03,
+      "backup_failure_day": 0.01,
+      "regional_price_sigma": 0.18,
+      "supply_shock_day": 0.001
+    },
+    "Kafue_dry": {
+      "outage_day": 0.15,
+      "route_day": 0.1,
+      "backup_failure_day": 0.025,
+      "regional_price_sigma": 0.28,
+      "supply_shock_day": 0.008
+    },
+    "Stress": {
+      "outage_day": 0.32,
+      "route_day": 0.2,
+      "backup_failure_day": 0.06,
+      "regional_price_sigma": 0.38,
+      "supply_shock_day": 0.1
+    },
+    "Both_rivers_dry": {
+      "outage_day": 0.15,
+      "route_day": 0.1,
+      "backup_failure_day": 0.025,
+      "regional_price_sigma": 0.28,
+      "supply_shock_day": 0.008
+    }
+  },
+  "risk_terms": {
+    "shock_price_multiplier": 1.6,
+    "shock_backup_available_fraction": 0.6,
+    "annual_fx_log_drift": 0.06,
+    "annual_fx_volatility": 0.15,
+    "late_payment_probability": 0.15,
+    "extra_collection_days": 30,
+    "one_invoice_default_probability": 0.025,
+    "loss_given_default": 0.75
+  },
+  "linked": {
+    "primary_source": "coal1",
+    "primary_availability_override": null,
+    "primary_mean_outage_days": 10,
+    "backup_price_from": "hfo",
+    "backup_availability": 0.9,
+    "backup_mean_outage_days": 5,
+    "import_dayahead_curtailment": 0.4,
+    "import_failure_hurdle": true,
+    "shed_exposure": 1.0,
+    "contract": {
+      "take_or_pay_share": 0.0,
+      "guaranteed_availability": 0.9,
+      "outage_compensation_usd_mwh": 0.0,
+      "compensation_cap_share": 0.15,
+      "customer_tolerance_share": 0.0
+    },
+    "reference_tariff_usd_mwh": 93.3,
+    "customer_discount": 0.05,
+    "import_dayahead_curtailment_by_case": {
+      "Kafue_dry": 0.05,
+      "Both_rivers_dry": 0.05,
+      "Stress": 0.05
+    },
+    "shared_failure": {
+      "major_per_year": 0.2,
+      "major_mean_days": 7,
+      "disturbances_per_year": 3,
+      "disturbance_hours": 4,
+      "disturbance_start_hour": 18,
+      "backup_on_site": false,
+      "penalty_applies": true
+    },
+    "solar_purchase_usd_mwh": 78
+  }
+}

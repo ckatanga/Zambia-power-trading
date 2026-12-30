@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="448" viewBox="0 0 1000 448" role="img" aria-labelledby="title desc"><title id="title">Who covers the mine during an outage?</title><desc id="desc">Mean annual trader profit in US dollars. Firm supply loses money in all four scenarios. With ZESCO covering the shortfall, the trader earns a positive mean before standby costs.</desc>
+<rect width="1000" height="448" fill="#F8FAF9"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="18">
+<text x="34.0" y="49.0" fill="#142E3D" font-size="29" font-weight="700" text-anchor="start">Who covers the mine during an outage?</text>
+<text x="35.0" y="83.0" fill="#405E6C" font-size="19" font-weight="400" text-anchor="start">Mean annual trader profit in US$ millions   /   Both offers priced at US$88.635 per MWh</text>
+<rect x="35.0" y="108.0" width="18.0" height="15.0" rx="0" fill="#B34D23"/>
+<text x="63.0" y="122.0" fill="#142E3D" font-size="18" font-weight="600" text-anchor="start">Trader guarantees supply</text>
+<rect x="343.0" y="108.0" width="18.0" height="15.0" rx="0" fill="#006E64"/>
+<text x="371.0" y="122.0" fill="#142E3D" font-size="18" font-weight="600" text-anchor="start">Mine retains ZESCO for shortfalls</text>
+<line x1="253.0" x2="253.0" y1="151.0" y2="363.0" stroke="#D7E1E3" stroke-width="1.2"/>
+<text x="253.0" y="385.0" fill="#405E6C" font-size="16" font-weight="400" text-anchor="middle">−4</text>
+<line x1="386.0" x2="386.0" y1="151.0" y2="363.0" stroke="#D7E1E3" stroke-width="1.2"/>
+<text x="386.0" y="385.0" fill="#405E6C" font-size="16" font-weight="400" text-anchor="middle">−3</text>
+<line x1="519.0" x2="519.0" y1="151.0" y2="363.0" stroke="#D7E1E3" stroke-width="1.2"/>
+<text x="519.0" y="385.0" fill="#405E6C" font-size="16" font-weight="400" text-anchor="middle">−2</text>
+<line x1="652.0" x2="652.0" y1="151.0" y2="363.0" stroke="#D7E1E3" stroke-width="1.2"/>
+<text x="652.0" y="385.0" fill="#405E6C" font-size="16" font-weight="400" text-anchor="middle">−1</text>
+<line x1="785.0" x2="785.0" y1="151.0" y2="363.0" stroke="#405E6C" stroke-width="2"/>
+<text x="785.0" y="385.0" fill="#405E6C" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="918.0" x2="918.0" y1="151.0" y2="363.0" stroke="#D7E1E3" stroke-width="1.2"/>
+<text x="918.0" y="385.0" fill="#405E6C" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="35.0" y="183.0" fill="#142E3D" font-size="19" font-weight="600" text-anchor="start">Base case</text>
+<rect x="514.3" y="164.0" width="270.7" height="26.0" rx="0" fill="#B34D23"/>
+<text x="504.3" y="183.0" fill="#B34D23" font-size="19" font-weight="700" text-anchor="end">−2.04</text>
+<rect x="785.0" y="164.0" width="59.7" height="26.0" rx="0" fill="#006E64"/>
+<text x="854.7" y="183.0" fill="#006E64" font-size="19" font-weight="700" text-anchor="start">+0.45</text>
+<text x="35.0" y="236.0" fill="#142E3D" font-size="19" font-weight="600" text-anchor="start">Kafue dry</text>
+<rect x="499.7" y="217.0" width="285.3" height="26.0" rx="0" fill="#B34D23"/>
+<text x="489.7" y="236.0" fill="#B34D23" font-size="19" font-weight="700" text-anchor="end">−2.15</text>
+<rect x="785.0" y="217.0" width="40.9" height="26.0" rx="0" fill="#006E64"/>
+<text x="835.9" y="236.0" fill="#006E64" font-size="19" font-weight="700" text-anchor="start">+0.31</text>
+<text x="35.0" y="289.0" fill="#142E3D" font-size="19" font-weight="600" text-anchor="start">Both rivers dry</text>
+<rect x="475.2" y="270.0" width="309.8" height="26.0" rx="0" fill="#B34D23"/>
+<text x="465.2" y="289.0" fill="#B34D23" font-size="19" font-weight="700" text-anchor="end">−2.33</text>
+<rect x="785.0" y="270.0" width="40.9" height="26.0" rx="0" fill="#006E64"/>
+<text x="835.9" y="289.0" fill="#006E64" font-size="19" font-weight="700" text-anchor="start">+0.31</text>
+<text x="35.0" y="342.0" fill="#142E3D" font-size="19" font-weight="600" text-anchor="start">Stress</text>
+<rect x="285.7" y="323.0" width="499.3" height="26.0" rx="0" fill="#B34D23"/>
+<text x="275.7" y="342.0" fill="#B34D23" font-size="19" font-weight="700" text-anchor="end">−3.75</text>
+<rect x="785.0" y="323.0" width="35.9" height="26.0" rx="0" fill="#006E64"/>
+<text x="830.9" y="342.0" fill="#006E64" font-size="19" font-weight="700" text-anchor="start">+0.27</text>
+<line x1="34.0" x2="966.0" y1="399.0" y2="399.0" stroke="#D7E1E3" stroke-width="1"/>
+<text x="35.0" y="428.0" fill="#405E6C" font-size="17" font-weight="400" text-anchor="start">2,000 simulated years per scenario. Any additional ZESCO standby charge is excluded.</text>
+</g>
+</svg>

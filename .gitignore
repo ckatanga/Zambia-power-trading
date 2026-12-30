@@ -1,0 +1,46 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and working files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
+/private/
+
+# Keep the checked-in research snapshot separate from new model runs.
+/run_output/
+/quick_output/
+/first_release/
+/first_test/
+/refreshed/
+/quoted/
+/revised/
+/seed27/
+/run/
+/trial/
+/all_cases/
+/quotes.csv
+/new_terms.xlsx
+/new_settings.json
+
+# Local dispatch solutions from --refresh or custom workbooks
+/grid_v[24]_*.csv
+/grid_v[24]_*.json

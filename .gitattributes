@@ -1,0 +1,12 @@
+# Stable bytes on Windows, Linux and macOS.
+* text=auto eol=lf
+*.xlsx binary
+*.gz binary
+*.zip binary
+*.png binary
+
+# Generated report and tables are available without dominating language statistics.
+*.csv linguist-generated=true
+report.html linguist-generated=true
+
+*.xz binary

@@ -1,0 +1,9 @@
+{
+  "usable_share_of_rating": 0.6,
+  "generation_mw": {"Kariba": 970, "Kafue Gorge": 1560, "Maamba": 240, "Zimbabwe": 400},
+  "load_mw": {"Lusaka West": 350, "Leopards Hill": 350, "Kabwe": 100, "Kitwe": 350, "Luano": 350, "Ndola": 100,
+              "Kansanshi": 200, "Lumwana": 100, "Kalumbila": 200},
+  "primary_node": "Maamba", "import_node": "Zimbabwe", "backup_node": "Ndola",
+  "mine_nodes": ["Kalumbila", "Kansanshi"],
+  "note": "Loads, generation split, circuit counts marked assumed and the 60% usable share are placeholders. The share is set so that a normal day is fully served. Replace with ZESCO data."
+}

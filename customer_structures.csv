@@ -1,0 +1,13 @@
+scenario,structure,sale_usd_mwh,mean_profit_usd,p05_profit_usd,loss_probability,share_of_mine_load,p95_peak_draw_usd,mine_saving_usd
+Base_2027,"Firm supply, trader carries outages",88.635,-2035195.807,-3589780.218,0.9965,0.9768854859,4389721.943,399208.1613
+Base_2027,"Primary plus imports, ZESCO tops up",88.635,448507.2605,165648.1001,0.0085,0.8082297026,1642687.167,330286.3009
+Base_2027,"Cheap SAPP hours only, ZESCO tops up",88.635,144993.549,78606.53796,0.002,0.1866770703,381218.7188,76286.33149
+Kafue_dry,"Firm supply, trader carries outages",88.635,-2145427.682,-3775700.067,0.9965,0.9833008662,4563137.346,401829.8322
+Kafue_dry,"Primary plus imports, ZESCO tops up",88.635,307210.5547,36950.9392,0.0335,0.7739618721,1659713.66,316282.6149
+Kafue_dry,"Cheap SAPP hours only, ZESCO tops up",88.635,-71126.8142,-72129.01627,1,0,120896.862,0
+Both_rivers_dry,"Firm supply, trader carries outages",88.635,-2329574.362,-4076139.378,0.9975,0.9802636808,4896638.727,400588.6742
+Both_rivers_dry,"Primary plus imports, ZESCO tops up",88.635,307210.5547,36950.9392,0.0335,0.7739618721,1659713.66,316282.6149
+Both_rivers_dry,"Cheap SAPP hours only, ZESCO tops up",88.635,-71126.8142,-72129.01627,1,0,120896.862,0
+Stress,"Firm supply, trader carries outages",88.635,-3754289.381,-5600266.002,1,0.957913828,6340091.63,391455.3175
+Stress,"Primary plus imports, ZESCO tops up",88.635,270041.0061,26214.40315,0.0385,0.6978069672,1503726.845,285161.6084
+Stress,"Cheap SAPP hours only, ZESCO tops up",88.635,-71126.8142,-72129.01627,1,0,120896.862,0

@@ -1,0 +1,32 @@
+name: Power model checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Reconcile saved results
+        run: python verify_snapshot.py
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run dispatch and trading tests
+        run: python -m unittest discover -v
+      - name: Run one deterministic case
+        run: |
+          python run.py --scenario Base_2027 --paths 0 --out quick_output
+          test -s quick_output/report.html
+          test -s quick_output/Base_2027/monthly.csv
